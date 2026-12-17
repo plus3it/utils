@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 **Commit Delta**: N/A
 
-**Released**: {% now 'utc', '%Y.%m.%d' %}
+**Released**: 2020.03.30
 
 **Summary**:
 

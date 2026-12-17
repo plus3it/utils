@@ -23,7 +23,7 @@
     CompanyName = 'Plus3 IT Systems'
 
     # Copyright statement for this module
-    Copyright = '(c) 2019 Maintainers of plus3it/cfn. All rights reserved.'
+    Copyright = '(c) 2019 Maintainers of plus3it/utils. All rights reserved.'
 
     # Description of the functionality provided by this module
     # Description = ''
